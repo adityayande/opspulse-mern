@@ -1,0 +1,19 @@
+{
+  "name": "opspulse-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpsPulse — Cloud Incident, Service & Runbook Tracker built with the MERN stack",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:demo": "npm --prefix server run dev:memory",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
